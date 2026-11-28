@@ -8,19 +8,19 @@ Project Links
 
 Click below to visit our FoodieHub website:
 
-https://anvesha068.github.io/College-Assignment/
+[https://anvesha068.github.io/College-Assignment/]
 
 2. Figma Design
 
 Click below to view our Figma design:
 
-https://www.figma.com/design/8ZCl72VS2RDCWncMz9u8io/Untitled?node-id=0-1&m=dev&t=kGNfWQjLWmLg6t0m-1
+[https://www.figma.com/design/8ZCl72VS2RDCWncMz9u8io/Untitled?node-id=0-1&m=dev&t=kGNfWQjLWmLg6t0m-1]
 
 3. Working Prototype
 
 Click below to explore our interactive Figma prototype:
 
-https://www.figma.com/proto/8ZCl72VS2RDCWncMz9u8io/Untitled?node-id=0-1&t=kGNfWQjLWmLg6t0m-1
+[https://www.figma.com/proto/8ZCl72VS2RDCWncMz9u8io/Untitled?node-id=0-1&t=kGNfWQjLWmLg6t0m-1]
 
 ---
 
